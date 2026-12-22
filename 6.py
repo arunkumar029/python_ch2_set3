@@ -1,0 +1,1 @@
+## using nested loops to print the following pattern: following function he nahi ha
